@@ -33,8 +33,6 @@ console.log("~~META______R$10.000")
 console.log("")
 console.log("                             ~~~~RESULTADO~~~~")
 console.log("")
-
-
 //meta batida
 if(resultado>=meta){
 console.log("PARABENS VOCÊ ATINGIU A META MENSAL!!")
@@ -94,7 +92,7 @@ console.log("")
 console.log("CARGO;")
 console.log(      cargo)
 console.log("")
-console.log("SALARIO BASE")
+console.log("SALARIO BASE R$:")
 console.log(      salarioBase)
 console.log("")
 console.log("DESEMPENHO")
